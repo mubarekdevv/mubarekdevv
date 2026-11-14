@@ -1,7 +1,6 @@
 👋 Hi, I'm Mubarek
 
-💻 Full Stack Developer | HTML, CSS, Bootstrap, JavaScript, Typescript, React, Firebase, nodejs, Python, Dart, Flutter
-🎨 UI/UX Designer | MERN stack Developer | Mobile application Developer
+💻 Full Stack Developer | Mobile Application Dev, JavaScript, Typescript, React, Firebase, nodejs, Python, Dart, Flutter | MERN stack Developer
 📬 Reach me: [Portfolio]Portfolio | Mubarek Jemal https://mubarekjemal.vercel.app/ | mubarekh80@gmail.com 
 
 ---
